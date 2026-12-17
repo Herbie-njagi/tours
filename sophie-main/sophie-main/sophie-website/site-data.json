@@ -1,0 +1,31 @@
+{
+  "contents": {
+    "brand_name": "Sophie Adventures",
+    "hero_headline": "Karibu. See Kenya with Sophie.",
+    "hero_subtitle": "",
+    "hero_primary_cta": "Plan my trip",
+    "hero_secondary_cta": "Browse tours",
+    "tours_heading": "Pick your kind of adventure",
+    "gallery_heading": "Moments from the trail",
+    "gallery_subtitle": "Recent mornings across Kenya's parks, reserves, and coast.",
+    "plan_heading": "Build your trip, then send it to Sophie",
+    "contact_heading": "Sophie Adventures",
+    "contact_subtitle": "Ask about dates, routes or prices."
+  },
+  "contacts": {
+    "whatsapp": "254714387339",
+    "email": "herbertnjagi24@gmail.com",
+    "phone_display": "+254714387339 · +254703670410",
+    "phone_labels": [
+      "+254714387339",
+      "+254703670410"
+    ],
+    "location": "Nairobi, Kenya",
+    "hours": "Daily, 7:00 AM - 8:00 PM EAT"
+  },
+  "socialLinks": [],
+  "gallery": [],
+  "tours": [],
+  "adverts": [],
+  "trendPosts": []
+}
